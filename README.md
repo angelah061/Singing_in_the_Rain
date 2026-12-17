@@ -17,3 +17,8 @@ The game is displayed on a 16x16 NeoPixel LED matrix, where a red bar at the bot
 
 - Microcontroller: ESP32
 - Sensors & Display: Microphone Module, 16x16 NeoPixel LED Matrix
+
+## Contributors
+- Angela Hu - Microphone sensor integration, YIN pitch detection, and game/audio code merge
+- Paige Manapat - 16x16 NeoPixel matrix game logic, level progression, and scoring system
+- Tony Nguyen - Hardware assembly/soldering and physical prototyping
