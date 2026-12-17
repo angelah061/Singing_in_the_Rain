@@ -11,7 +11,7 @@ The game is displayed on a 16x16 NeoPixel LED matrix, where a red bar at the bot
 ## Repository Structure
 
 - SIR_Arduino/ - Arduino code for ESP32 microcontroller, including real-time microphone audio sampling, YIN pitch detection, and 16x16 LED matrix game logic.
-- SIR_Processing/ - Processing sketch for capturing vocal pitch via a laptop microphone, dispalying the detected frequency/note, and sending pitch data over serial communication (requires a separate Arduino sketch to drive the LED matrix).
+- SIR_Processing/ - Processing sketch for capturing vocal pitch via a laptop microphone, displaying the detected frequency/note, and sending pitch data over serial communication (requires a separate Arduino sketch to drive the LED matrix).
 
 ## Hardware
 
