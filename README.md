@@ -1,36 +1,19 @@
-# CICS 256 Group Project
+# Singing in the Rain - CICS 256 Group Project
 
-Website link: https://sites.google.com/d/1fA5ZIhUzEdcZzkpGbuQVeFwnGa2PZEYJ/p/1BR89c-b04SNDUCn07V9MwENry5f-9QHB/edit
+Project Website: [View Our Google Site](https://sites.google.com/umass.edu/singingintherain?usp=sharing)
 
-Timeline and Important Deadline
+## Overview
 
-Week 2: 11/05 – 11/15 Start working on project & project website
-- Draft out general structure of the game → coding + physical 
-- Understanding how components work
-- Setting up the website
+Singing in the Rain is a pitch-controlled arcade game built for CICS 256 (Make: A Hands-on Introduction to Physical Computing). The player will sing into a microphone to steer an umbrella and shield themselves from incoming raindrops.
 
-11/? Proposal presentations (Date TBD)
+The game is displayed on a 16x16 NeoPixel LED matrix, where a red bar at the bottom represents your umbrella and falling blue columns act as raindrops. Because the umbrella's horizontal position is mapped directly to your vocal pitch, you have to hit the right notes at the right time to block every drop!
 
-11/12 Project website Due (create the website)
+## Repository Structure
 
-Week 3: 11/16 – 11/22 Start on the coding for the project
-- Start and have a working demo
+- SIR_Arduino/ - Arduino code for ESP32 microcontroller, including real-time microphone audio sampling, YIN pitch detection, and 16x16 LED matrix game logic.
+- SIR_Processing/ - Processing sketch used for audio/pitch visualization, serial communication, and testing.
 
-Week 4: 11/23 – 11/30 (Thanksgiving break in between)
-- Polish project, add finishing details to make the project complete
+## Hardware
 
-Week 5: 12/01 – 12/03 
-- Finishing demo
-- Complete project milestone report 
-
-12/03 Project Milestone Report Due
-
-12/04 Present demo
-
-Week 6: 12/05 – 12/15 
-- Revise demo
-- Complete final project report 
-
-12/15 Final Project Report Due
-
-12/15 Project Website Update
+- Microcontroller: ESP32
+- Sensors & Display: Microphone Module, 16x16 NeoPixel LED Matrix
